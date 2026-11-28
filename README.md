@@ -1,4 +1,4 @@
-# 🛡️ Cybersecurity & Engineering Notes
+# 🛡️Cybersecurity & Engineering Notes
 
 A space where I publish technical deep-dives, experiments, and architectural breakdowns across cybersecurity and systems engineering.
 
