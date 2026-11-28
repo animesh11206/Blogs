@@ -3,7 +3,6 @@ title: "The Headful Browser Tax: Engineering an Anti-Fragile Email Verifier"
 subtitle: "Surviving hostile bot-detection, zombie renderers, and zero-compute caching."
 date: 2026-11-28
 description: "Why verifying modern enterprise email addresses requires running headful browsers inside virtual displays, and how to survive the brutal CPU and fingerprinting penalties that come with it."
-tags: ["engineering", "architecture", "docker", "anti-bot", "automation", "python"]
 ---
 
 # The Headful Browser Tax: Engineering an Anti-Fragile Email Verifier
